@@ -14,6 +14,7 @@ module purge
 # Carga tus modulos en la siguiente linea
 
 module load nextflow/25.10.4
+module load singularity/3.7.0
 
 # Your script goes here
 

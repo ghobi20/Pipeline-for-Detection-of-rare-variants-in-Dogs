@@ -3,6 +3,7 @@
 custom_pipeline/results
 sarek/sarek_results
 sarek/singularity_cache
+custom_pipeline/cache
 
 #También tengo que ignorar los cachés de nextflow
 **/.nextflow/

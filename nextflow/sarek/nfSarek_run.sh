@@ -23,4 +23,4 @@ export SINGULARITY_CACHEDIR="/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scr
 export SINGULARITY_TMPDIR="/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/singularity_cache/tmp"
 export NXF_SINGULARITY_CACHEDIR="/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/singularity_cache/nfx_cache"
 
-nextflow run nf-core/sarek -r 3.10.0 -profile singularity -params-file sarek_paramFile.json -c sarek.config -with-report -resume eb7a1e2c-a917-4a2d-876a-af436a08857c
+nextflow run nf-core/sarek -r 3.10.0 -profile singularity -params-file sarek_paramFile.json -c sarek.config -with-report 
